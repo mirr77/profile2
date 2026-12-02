@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { SafeImage } from '../components/SafeImage';
 import { ResumeModal } from '../components/ResumeModal';
+import TechStack from '../components/TechStack';
 import { HOTLINK_ASSETS, NavigateFn } from '../types';
 
 interface LandingPageProps {
@@ -68,7 +69,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
   };
 
   const handleCopyPhone = () => {
-    navigator.clipboard?.writeText('010-2345-6789');
+    navigator.clipboard?.writeText('010-7611-5399');
     setCopiedPhone(true);
     window.setTimeout(() => setCopiedPhone(false), 1800);
   };
@@ -171,13 +172,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
           </div>
 
           <div className="relative z-10 max-w-[960px] mx-auto px-6 flex flex-col items-center text-center">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFFFFF]/95 backdrop-blur-md border border-[#E5E7EB] shadow-sm mb-8">
-              <span className="w-2 h-2 rounded-full bg-[#52B413] animate-pulse" />
-              <span className="font-mono-code text-xs font-medium text-[#586255]">
-                Backend &amp; Full-Stack Engineer
-              </span>
-            </div>
-
             <h1
               className="font-goheung text-[36px] sm:text-[50px] md:text-[62px] leading-[1.18] font-bold text-[#1F2937] tracking-tight max-w-4xl"
               style={{ fontSize: 'clamp(39px, 5.2vw, 65px)' }}
@@ -196,7 +190,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => scrollToSection('about')}
-                className="inline-flex items-center justify-center h-12 px-6 rounded-xl bg-[#FFFFFF]/95 backdrop-blur-md border border-[#E5E7EB] text-[#1F2937] font-semibold shadow-sm hover:bg-[#FAFBF8] hover:border-[#91B83C]/40 active:scale-[0.98] transition-all text-center text-[16px] cursor-pointer"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-xl bg-[#FFFFFF]/95 backdrop-blur-md border border-[#E5E7EB] text-[#1F2937] font-semibold shadow-sm hover:-translate-y-0.5 hover:bg-[#F3FCE0] hover:border-[#91B83C] hover:text-[#141F00] hover:shadow-md active:scale-[0.98] transition-all duration-200 text-center text-[16px] cursor-pointer"
               >
                 About Me
               </button>
@@ -319,7 +313,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                           className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-left hover:text-[#4B6700] transition-colors cursor-pointer"
                         >
                           <p className="text-[15px] font-semibold text-[#1F2937]">전남광주 청년 AI 솔버톤 최우수상</p>
-                          <p className="text-[13px] text-[#586255] font-mono-code font-medium">농담 (밭머리) →</p>
+                          <p className="text-[13px] text-[#586255] font-mono-code font-medium">농담 (밭머리)</p>
                         </button>
                         <button
                           type="button"
@@ -327,7 +321,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                           className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pt-2 border-t border-[#E5E7EB]/50 text-left hover:text-[#4B6700] transition-colors cursor-pointer"
                         >
                           <p className="text-[15px] font-semibold text-[#1F2937]">스마트인재 개발원 실전 프로젝트 최우수상</p>
-                          <p className="text-[13px] text-[#586255] font-mono-code font-medium">FaceFit →</p>
+                          <p className="text-[13px] text-[#586255] font-mono-code font-medium">FaceFit</p>
                         </button>
                       </div>
                     </div>
@@ -371,8 +365,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                     </div>
                   </div>
 
-                  <div className="pt-4 border-t border-[#E5E7EB]/80 flex items-center justify-between">
-                    <span className="text-xs font-mono-code text-[#8A9486]">Updated 2026</span>
+                  <div className="pt-4 border-t border-[#E5E7EB]/80 flex items-center justify-end">
                     <button
                       type="button"
                       onClick={() => setResumeOpen(true)}
@@ -513,12 +506,12 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                         <div className="pt-4 border-t border-[#E5E7EB]/80 flex flex-wrap items-center justify-between gap-3">
                           <a
                             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#E5E7EB] bg-[#FAFBF8] hover:bg-[#FFFFFF] hover:border-[#4B6700]/40 text-[12px] font-mono-code text-[#586255] hover:text-[#4B6700] transition-all shadow-xs"
-                            href="https://github.com/kasic2014/facefit_nw"
+                            href="https://github.com/kasic2014/facefit_nw.git"
                             rel="noreferrer"
                             target="_blank"
                           >
                             <span className="material-symbols-outlined text-[15px] text-[#4B6700]">terminal</span>
-                            <span>github.com/kasic2014/facefit_nw</span>
+                            <span>github.com/kasic2014/facefit_nw.git</span>
                             <span className="material-symbols-outlined text-[13px] opacity-70">open_in_new</span>
                           </a>
                           <button
@@ -750,86 +743,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
         </section>
 
         {/* SECTION: TECH STACK */}
-        <section className="py-20 md:py-24 border-t border-[#E5E7EB]" id="skills">
-          <div className="max-w-[1140px] mx-auto px-6">
-            <div className="flex flex-col items-start gap-1.5 mb-12">
-              <div className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#4B6700]" />
-                <span className="font-mono-code text-[12px] font-semibold tracking-wider text-[#586255] uppercase">
-                  Technologies I Work With
-                </span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#1F2937] tracking-tight">기술 스택</h2>
-              <p className="text-[14px] text-[#586255] max-w-2xl mt-1">
-                프로덕션 환경에서 검증하고 실제 프로젝트에 적용한 기술군입니다.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                {
-                  icon: 'terminal',
-                  title: 'Backend',
-                  sub: 'Core Services',
-                  items: ['Java', 'Spring Boot', 'Node.js', 'NestJS', 'Python', 'FastAPI'],
-                },
-                {
-                  icon: 'web',
-                  title: 'Frontend',
-                  sub: 'Client & UI',
-                  items: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS'],
-                },
-                {
-                  icon: 'database',
-                  title: 'Database',
-                  sub: 'Data Persistence',
-                  items: ['PostgreSQL', 'Oracle', 'MySQL', 'Redis', 'Supabase'],
-                },
-                {
-                  icon: 'psychology',
-                  title: 'AI / ML',
-                  sub: 'LLM & Applied AI',
-                  items: ['OpenAI API', 'YOLOv8', 'Whisper STT', 'TTS Pipeline'],
-                },
-                {
-                  icon: 'cloud',
-                  title: 'Cloud / Infra',
-                  sub: 'DevOps & CI/CD',
-                  items: ['Ncloud Object Storage', 'Docker', 'Nginx', 'GitHub Actions'],
-                },
-                {
-                  icon: 'handshake',
-                  title: 'Tools / Workflow',
-                  sub: 'Agile & Collaboration',
-                  items: ['Git', 'Jira', 'Notion', 'Figma', 'Slack'],
-                },
-              ].map((cat) => (
-                <div
-                  key={cat.title}
-                  className="rounded-2xl border border-[#E5E7EB] bg-[#FFFFFF] p-6 shadow-[0_1px_3px_rgba(0,0,0,0.03),0_4px_14px_rgba(0,0,0,0.02)] flex flex-col gap-4"
-                >
-                  <div className="flex items-center justify-between pb-3 border-b border-[#E5E7EB]">
-                    <div className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-[#4B6700] text-[20px]">{cat.icon}</span>
-                      <h3 className="font-bold text-[#1F2937] text-[16px]">{cat.title}</h3>
-                    </div>
-                    <span className="font-mono-code text-[11px] text-[#8A9486]">{cat.sub}</span>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {cat.items.map((item) => (
-                      <span
-                        key={item}
-                        className="px-3 py-1 rounded-full bg-[#F2F5EF] border border-[#E5E7EB] text-[#1F2937] font-mono-code text-[12px]"
-                      >
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <TechStack />
 
         {/* SECTION: CONTACT */}
         <section className="py-20 md:py-24 border-t border-[#E5E7EB]" id="contact">
@@ -850,10 +764,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                   <p className="text-[15px] text-[#586255] leading-relaxed">
                     새로운 기술적 도전, 대규모 트래픽 아키텍처 개선, 엔지니어링 협업 제안 등 언제나 열려 있습니다. 편하게 메시지를 남겨주세요.
                   </p>
-                  <div className="inline-flex items-center gap-2 text-[13px] font-mono-code text-[#4B6700] font-semibold pt-2">
-                    <span className="material-symbols-outlined text-[18px]">bolt</span>
-                    <span>보통 24시간 이내에 신속하게 회신합니다.</span>
-                  </div>
                 </div>
 
                 <div className="lg:col-span-6 flex flex-col gap-3">
@@ -866,15 +776,15 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                         <span className="text-[11px] font-mono-code text-[#8A9486] block">Direct Email</span>
                         <a
                           className="text-[14px] font-mono-code font-semibold text-[#1F2937] hover:text-[#4B6700]"
-                          href="mailto:candidate@example.com"
+                          href="mailto:rlatjdud795@gmail.com"
                         >
-                          candidate@example.com
+                          rlatjdud795@gmail.com
                         </a>
                       </div>
                     </div>
                     <a
                       className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E5E7EB] text-[12px] font-mono-code text-[#586255] hover:text-[#4B6700] hover:border-[#4B6700]/50 shadow-xs active:scale-95 transition-all"
-                      href="mailto:candidate@example.com"
+                      href="mailto:rlatjdud795@gmail.com"
                     >
                       <span>보내기</span>
                       <span className="material-symbols-outlined text-[13px]">send</span>
@@ -888,7 +798,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                       </div>
                       <div>
                         <span className="text-[11px] font-mono-code text-[#8A9486] block">Mobile Phone</span>
-                        <span className="text-[14px] font-mono-code font-semibold text-[#1F2937]">010-2345-6789</span>
+                        <span className="text-[14px] font-mono-code font-semibold text-[#1F2937]">010-7611-5399</span>
                       </div>
                     </div>
                     <button
@@ -909,17 +819,17 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                         <span className="text-[11px] font-mono-code text-[#8A9486] block">GitHub Profile</span>
                         <a
                           className="text-[14px] font-mono-code font-semibold text-[#1F2937] hover:text-[#4B6700]"
-                          href="https://github.com/kasic2014"
+                          href="https://github.com/mirr77"
                           rel="noreferrer"
                           target="_blank"
                         >
-                          github.com/kasic2014
+                          github.com/mirr77
                         </a>
                       </div>
                     </div>
                     <a
                       className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E5E7EB] text-[12px] font-mono-code text-[#586255] hover:text-[#4B6700] hover:border-[#4B6700]/50 shadow-xs active:scale-95 transition-all"
-                      href="https://github.com/kasic2014"
+                      href="https://github.com/mirr77"
                       rel="noreferrer"
                       target="_blank"
                     >
@@ -962,7 +872,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
             </button>
             <a
               className="hover:text-[#1F2937] transition-colors flex items-center gap-1"
-              href="https://github.com/kasic2014"
+              href="https://github.com/mirr77"
               rel="noreferrer"
               target="_blank"
             >

@@ -14,7 +14,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ open, onClose, onNavig
     const content = [
       '김서영 (Seoyoung Kim) | Backend & Full-Stack Engineer',
       'Location: Jeonnam-Gwangju, KR (UTC+9)',
-      'Email: candidate@example.com | Phone: 010-2345-6789',
+      'Email: rlatjdud795@gmail.com | Phone: 010-7611-5399',
       '',
       '[수상 (Awards)]',
       '- 전남광주 청년 AI 솔버톤 최우수상 (농담 - 밭머리)',
@@ -83,7 +83,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ open, onClose, onNavig
               </p>
             </div>
             <div className="text-xs font-mono-code text-[#586255]">
-              candidate@example.com
+              rlatjdud795@gmail.com
             </div>
           </div>
 

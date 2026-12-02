@@ -170,7 +170,7 @@ export const FaceFitPage: React.FC<FaceFitPageProps> = ({ onNavigate }) => {
                 <div className="flex flex-wrap items-center gap-3">
                   <a
                     className="inline-flex items-center justify-center h-11 px-5 rounded-xl bg-[#FFFFFF] border border-[#E5E7EB] text-[#202A24] text-[14px] font-semibold hover:border-[#91B83C] hover:bg-[#FAFBF8] transition-all shadow-sm"
-                    href="https://github.com/kasic2014/facefit_nw"
+                    href="https://github.com/kasic2014/facefit_nw.git"
                     rel="noopener noreferrer"
                     target="_blank"
                   >
@@ -980,12 +980,12 @@ export const FaceFitPage: React.FC<FaceFitPageProps> = ({ onNavigate }) => {
               </div>
               <a
                 className="shrink-0 inline-flex items-center justify-center h-11 px-5 rounded-xl bg-[#FFFFFF] border border-[#E5E7EB] text-[#202A24] font-mono-code text-[13px] font-semibold hover:border-[#91B83C] transition-colors shadow-sm"
-                href="https://github.com/kasic2014/facefit_nw"
+                href="https://github.com/kasic2014/facefit_nw.git"
                 rel="noopener noreferrer"
                 target="_blank"
               >
                 <span className="material-symbols-outlined text-[18px] mr-2">terminal</span>
-                github.com/kasic2014/facefit_nw (Private)
+                github.com/kasic2014/facefit_nw.git (Private)
               </a>
             </div>
 
@@ -1054,7 +1054,7 @@ export const FaceFitPage: React.FC<FaceFitPageProps> = ({ onNavigate }) => {
             </nav>
             <a
               className="font-mono-code text-[13px] text-[#6B7280] hover:text-[#202A24] transition-colors flex items-center gap-1"
-              href="https://github.com/kasic2014"
+              href="https://github.com/mirr77"
               rel="noopener noreferrer"
               target="_blank"
             >
